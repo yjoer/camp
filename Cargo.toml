@@ -3,14 +3,8 @@ name = "camp"
 edition = "2021"
 default-run = "camp"
 
-[workspace]
-members = [
-	"examples/http/axum",
-	"examples/http/axum-connect",
-	"examples/ratatui/counter",
-	"examples/ratatui/counter-elm",
-	"examples/ratatui/json-editor",
-]
+[features]
+windows_subsystem = []
 
 [lib]
 crate-type = ["cdylib", "lib"]
@@ -60,5 +54,15 @@ features = [
 	"Win32_UI_WindowsAndMessaging",
 ]
 
-[features]
-windows_subsystem = []
+[workspace]
+members = [
+	"examples/http/axum",
+	"examples/http/axum-connect",
+	"examples/ratatui/counter",
+	"examples/ratatui/counter-elm",
+	"examples/ratatui/json-editor",
+]
+
+[profile.profiling]
+inherits = "release"
+debug = true

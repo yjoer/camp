@@ -204,6 +204,7 @@ function stylistic() {
 				'@stylistic/array-bracket-newline': ['error', 'consistent'],
 				'@stylistic/function-paren-newline': ['error', 'multiline-arguments'],
 				'@stylistic/implicit-arrow-linebreak': ['error', 'beside'],
+				'@stylistic/list-style': 'off',
 				'@stylistic/multiline-ternary': ['error', 'never'],
 				'@stylistic/object-curly-newline': ['error', { consistent: true }],
 				'@stylistic/operator-linebreak': ['error', 'after', { overrides: { '?': 'before', ':': 'before', '|': 'before' } }],
@@ -221,6 +222,8 @@ function stylistic() {
 				'@stylistic/jsx-closing-bracket-location': ['error', { nonEmpty: 'after-props', selfClosing: 'tag-aligned' }],
 				'@stylistic/jsx-one-expression-per-line': ['error', { allow: 'non-jsx' }],
 				'@stylistic/jsx-self-closing-comp': 'error',
+				'@stylistic/jsx-shorthand-boolean': 'error',
+				'@stylistic/jsx-shorthand-fragment': 'error',
 				'@stylistic/jsx-wrap-multilines': ['error', {
 					declaration: 'parens-new-line',
 					assignment: 'parens-new-line',
