@@ -62,3 +62,7 @@ features = [
 
 [features]
 windows_subsystem = []
+
+[profile.profiling]
+inherits = "release"
+debug = true
