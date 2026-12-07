@@ -177,7 +177,7 @@ const pgbench: Runner = {
 		const text = `${result.stdout.toString()}\n${result.stderr.toString()}`;
 		const rate = Number(text.match(/tps\s*=\s*([\d.]+)/)?.[1]);
 		const avg = Number(text.match(/latency average\s*=\s*([\d.]+)\s*ms/)?.[1]);
-		if (!Number.isFinite(rate) || !Number.isFinite(avg)) throw new Error(`could not parse pgbench output: ${text}`);
+		if (!Number.isFinite(rate) || !Number.isFinite(avg)) throw new TypeError(`could not parse pgbench output: ${text}`);
 		return { rate, avg };
 	},
 };
