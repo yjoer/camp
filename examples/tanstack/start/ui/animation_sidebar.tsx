@@ -45,7 +45,7 @@ function SidebarTransition() {
 
 		if (state === 'opening') {
 			el.style.transition = 'transform 250ms';
-			void el.clientWidth; // reflow
+			const _ = el.clientWidth; // reflow
 			el.style.transform = 'translateX(0)';
 		} else {
 			el.style.transform = 'translateX(100%)';

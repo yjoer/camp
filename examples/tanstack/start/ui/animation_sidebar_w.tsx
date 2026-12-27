@@ -45,7 +45,7 @@ function SidebarMaxWidth() {
 		if (state !== 'opening' && state !== 'closing') return;
 
 		if (state === 'opening') {
-			void el.clientWidth; // reflow
+			const _ = el.clientWidth; // reflow
 			el.style.maxWidth = '300px';
 		} else {
 			el.style.maxWidth = '0px';
