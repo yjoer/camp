@@ -201,7 +201,9 @@ function stylistic() {
 			rules: {
 				...config.rules,
 				// spacing
+				'@stylistic/array-bracket-spacing': ['error', 'never'],
 				'@stylistic/no-mixed-spaces-and-tabs': ['error', 'smart-tabs'],
+				'@stylistic/object-curly-spacing': ['error', 'always'],
 				// line breaks
 				'@stylistic/array-bracket-newline': ['error', 'consistent'],
 				'@stylistic/function-paren-newline': ['error', 'multiline-arguments'],
