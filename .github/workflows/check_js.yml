@@ -24,7 +24,7 @@ jobs:
         #   fi
         run: pnpm install --frozen-lockfile
       - name: Generate Types
-        run: vp run -r gen-types
+        run: vp run -r --if-present gen-types
       - name: Oxlint
         run: vp lint
       - name: ESLint

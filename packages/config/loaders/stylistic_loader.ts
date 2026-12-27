@@ -1,7 +1,5 @@
 // oxlint-disable import/no-default-export
 export default function stylistic_loader(source: string) {
-	if (!/from\s*['"].*rolldown-runtime/.test(source)) return source;
-
 	const names = new Map<string, string>();
 	let imports = '';
 	const patched = source.replaceAll(/__require\("([^"]+)"\)/g, (_match: string, specifier: string) => {

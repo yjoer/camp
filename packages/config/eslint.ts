@@ -116,6 +116,8 @@ function tanstack_router() {
 		plugins: { '@tanstack/router': router_plugin as unknown as Plugin },
 		rules: {
 			'@tanstack/router/create-route-property-order': 'error',
+			'@tanstack/router/no-unselected-router-state': 'error',
+			'@tanstack/router/prefer-structural-sharing': 'error',
 			'@tanstack/router/route-param-names': 'error',
 		},
 	} satisfies ConfigWithExtends;

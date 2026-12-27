@@ -44,7 +44,7 @@ function DetailsMaxHeight() {
 		if (state !== 'opening' && state !== 'closing') return;
 
 		if (state === 'opening') {
-			void el.clientHeight; // reflow
+			const _ = el.clientHeight; // reflow
 			el.style.maxHeight = '72px';
 		} else {
 			el.style.maxHeight = '';

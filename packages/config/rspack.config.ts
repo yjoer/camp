@@ -47,8 +47,8 @@ const config: Configuration = {
 				loader: path.join(project_path, 'loaders', 'synckit_loader.ts'),
 			},
 			{
-				// vendor uses __require from rolldown-runtime, which rspack cannot
-				// trace, so rewrite those calls to static imports
+				// vendor calls rolldown's __require helper, which rspack cannot trace,
+				// so rewrite those calls to static imports
 				test: /@stylistic[\\/]eslint-plugin[\\/]dist[\\/]vendor\.js$/,
 				loader: path.join(project_path, 'loaders', 'stylistic_loader.ts'),
 			},
