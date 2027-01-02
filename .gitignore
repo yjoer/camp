@@ -1,6 +1,7 @@
 .build/
 .camp/
 .dart_tool/
+.flint/
 .gradle/
 .idea/
 .ipynb_checkpoints/

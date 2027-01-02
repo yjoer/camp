@@ -19,20 +19,15 @@
 		"webpack-node-externals": "catalog:"
 	},
 	"devDependencies": {
-		"@rspack/core": "catalog:",
 		"@types/webpack-node-externals": "catalog:",
 		"typescript": "catalog:",
 		"webpack": "catalog:"
 	},
 	"peerDependencies": {
-		"@rspack/core": "^2",
 		"webpack": "^5",
 		"webpack-merge": "^6"
 	},
 	"peerDependenciesMeta": {
-		"@rspack/core": {
-			"optional": true
-		},
 		"webpack": {
 			"optional": true
 		}

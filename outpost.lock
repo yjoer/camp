@@ -1,0 +1,120 @@
+version = 1
+
+[[tool]]
+backend = "github"
+api_url = ""
+full_name = "pnpm/pnpm"
+lane = ""
+requested = "12.31.0"
+tag_name = "v12.31.0"
+
+[[tool.asset]]
+targets = ["x86_64-linux-gnu"]
+url = "https://github.com/pnpm/pnpm/releases/download/v12.31.0/pnpm-linux-x64.tar.gz"
+size = 29801803
+format = "tar_gz"
+integrity = "sha256:d944b01e5fd762fef32b70e8ffcfbf52ff59d3c4d68f3c0b0122a4d24ca07c6a"
+
+[[tool.asset]]
+targets = ["aarch64-linux-gnu"]
+url = "https://github.com/pnpm/pnpm/releases/download/v12.31.0/pnpm-linux-arm64.tar.gz"
+size = 27217416
+format = "tar_gz"
+integrity = "sha256:5bc2b54b4840527a9490445953c73c15613042f90a17a046aa80d01ea7677327"
+
+[[tool.asset]]
+targets = ["x86_64-linux-musl"]
+url = "https://github.com/pnpm/pnpm/releases/download/v12.31.0/pnpm-linux-x64-musl.tar.gz"
+size = 29844404
+format = "tar_gz"
+integrity = "sha256:49c664edfd7c730ef41d70013c70474a852a599e2004cdcc4209a65fda3b3fe4"
+
+[[tool.asset]]
+targets = ["aarch64-linux-musl"]
+url = "https://github.com/pnpm/pnpm/releases/download/v12.31.0/pnpm-linux-arm64-musl.tar.gz"
+size = 27220342
+format = "tar_gz"
+integrity = "sha256:b71e52db149246935997b4e1349005d4ce321bfc98d42a5de634f7a74b2a364b"
+
+[[tool.asset]]
+targets = ["x86_64-macos"]
+url = "https://github.com/pnpm/pnpm/releases/download/v12.31.0/pnpm-darwin-x64.tar.gz"
+size = 29128644
+format = "tar_gz"
+integrity = "sha256:5d79d902e4c188b9ad5aec43287bb732681180c3c2a12ef962ca98d1a9d99698"
+
+[[tool.asset]]
+targets = ["aarch64-macos"]
+url = "https://github.com/pnpm/pnpm/releases/download/v12.31.0/pnpm-darwin-arm64.tar.gz"
+size = 26370770
+format = "tar_gz"
+integrity = "sha256:c8163d4856716a7bd40c0048901d6203e139da62bc113339182fdfdeed9270f9"
+
+[[tool.asset]]
+targets = ["x86_64-windows-msvc"]
+url = "https://github.com/pnpm/pnpm/releases/download/v12.31.0/pnpm-win32-x64.zip"
+size = 27381207
+format = "zip"
+integrity = "sha256:2ea653d3624705a915eb0e3b142909c54fd0fd49ab0398e3e5fff78f464bff31"
+
+[[tool.asset]]
+targets = ["aarch64-windows-msvc"]
+url = "https://github.com/pnpm/pnpm/releases/download/v12.31.0/pnpm-win32-arm64.zip"
+size = 25828152
+format = "zip"
+integrity = "sha256:b21915725ef8df5018dc24d4ae4bac1763a170a18c8913d18805509a618cac85"
+
+[[tool]]
+backend = "java"
+distribution = "temurin"
+requested = "21"
+version = "21.0.13.1+2"
+
+[[tool.asset]]
+targets = ["x86_64-linux-gnu"]
+url = "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.13.1%2B2/OpenJDK21U-jdk_x64_linux_hotspot_21.0.13.1_2.tar.gz"
+size = 207869899
+format = "tar_gz"
+integrity = "sha256:bb8a93f9ae6e7a693b2b721e85dbeff26ae1a77447985a8d7afcdd9c7cf6222e"
+
+[[tool.asset]]
+targets = ["aarch64-linux-gnu"]
+url = "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.13.1%2B2/OpenJDK21U-jdk_aarch64_linux_hotspot_21.0.13.1_2.tar.gz"
+size = 206031041
+format = "tar_gz"
+integrity = "sha256:8c72816a6b308842d5ed1f13e5826b69c567da4784f7238d7e800efa71fe54b1"
+
+[[tool.asset]]
+targets = ["x86_64-linux-musl"]
+url = "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.13.1%2B2/OpenJDK21U-jdk_x64_alpine-linux_hotspot_21.0.13.1_2.tar.gz"
+size = 208065382
+format = "tar_gz"
+integrity = "sha256:87af8e1557222db2a29c9d055c34a317916b4ddbdb91474d04b35229d337193e"
+
+[[tool.asset]]
+targets = ["aarch64-linux-musl"]
+url = "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.13.1%2B2/OpenJDK21U-jdk_aarch64_alpine-linux_hotspot_21.0.13.1_2.tar.gz"
+size = 205981559
+format = "tar_gz"
+integrity = "sha256:8e3ef290b2c182fed0f4318dfb928cde1f5b95bf5c28ff4bb236d38b0b177a74"
+
+[[tool.asset]]
+targets = ["x86_64-macos"]
+url = "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.13.1%2B2/OpenJDK21U-jdk_x64_mac_hotspot_21.0.13.1_2.tar.gz"
+size = 193986883
+format = "tar_gz"
+integrity = "sha256:1b5eff1741bb83d32e2e19aade71452bb42e40f047c01d3e178d438304c9a26d"
+
+[[tool.asset]]
+targets = ["aarch64-macos"]
+url = "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.13.1%2B2/OpenJDK21U-jdk_aarch64_mac_hotspot_21.0.13.1_2.tar.gz"
+size = 199772678
+format = "tar_gz"
+integrity = "sha256:48067f2b7c958ed104a9d8a5749be7d25220b0a356b4d2d1bcfaab3e16ad0b14"
+
+[[tool.asset]]
+targets = ["x86_64-windows-msvc"]
+url = "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.13.1%2B2/OpenJDK21U-jdk_x64_windows_hotspot_21.0.13.1_2.zip"
+size = 205447663
+format = "zip"
+integrity = "sha256:bbebea1469996b276683c9299c227b294f85c847039c82633218186a4ad4fbf2"
