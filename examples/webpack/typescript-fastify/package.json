@@ -3,10 +3,10 @@
 	"type": "module",
 	"scripts": {
 		"build": "cross-env NODE_ENV='production' NODE_OPTIONS='--import=tsx' webpack",
-		"build:rspack": "cross-env NODE_ENV='production' NODE_OPTIONS='--import=tsx' rspack build",
+		"build:rspack": "cross-env NODE_ENV='production' rspack build",
 		"dev": "cross-env NODE_OPTIONS='--import=tsx' webpack --watch",
 		"dev:jiti": "cross-env NODE_OPTIONS='--import=jiti/register' webpack --disable-interpret -c ./webpack.jiti.ts --watch",
-		"dev:rspack": "cross-env NODE_ENV='development' NODE_OPTIONS='--import=tsx' rspack --watch"
+		"dev:rspack": "cross-env NODE_ENV='development' rspack --watch"
 	},
 	"dependencies": {
 		"bcrypt": "catalog:",
@@ -16,6 +16,7 @@
 	},
 	"devDependencies": {
 		"@camp-org/webpack": "workspace:*",
+		"@flint-js/rspack-plugins": "catalog:",
 		"@rspack/cli": "catalog:",
 		"@rspack/core": "catalog:",
 		"@types/bcrypt": "catalog:",
@@ -24,7 +25,6 @@
 		"tsx": "catalog:",
 		"typescript": "catalog:",
 		"webpack": "catalog:",
-		"webpack-cli": "catalog:",
-		"webpack-merge": "catalog:"
+		"webpack-cli": "catalog:"
 	}
 }
